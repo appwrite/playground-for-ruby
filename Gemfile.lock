@@ -5,7 +5,7 @@ GEM
       mime-types (~> 3.4.1)
     ast (2.4.2)
     colorize (1.1.0)
-    dotenv (2.8.1)
+    dotenv (3.2.0)
     json (2.6.2)
     mime-types (3.4.1)
       mime-types-data (~> 3.2015)
