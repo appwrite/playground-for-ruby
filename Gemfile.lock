@@ -1,15 +1,17 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    appwrite (11.0.2)
-      mime-types (~> 3.4.1)
+    appwrite (30.8.0)
+      mime-types (~> 3.6)
     ast (2.4.2)
     colorize (1.1.0)
     dotenv (2.8.1)
     json (2.6.2)
-    mime-types (3.4.1)
-      mime-types-data (~> 3.2015)
-    mime-types-data (3.2022.0105)
+    logger (1.7.0)
+    mime-types (3.7.1)
+      logger
+      mime-types-data (~> 3.2025, >= 3.2025.0507)
+    mime-types-data (3.2026.1209)
     parallel (1.22.1)
     parser (3.1.2.1)
       ast (~> 2.4.1)
@@ -37,7 +39,7 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  appwrite (~> 11.0, >= 11.0.2)
+  appwrite (~> 30.0, >= 30.8.0)
   colorize
   dotenv
   mime-types
