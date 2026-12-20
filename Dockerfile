@@ -1,4 +1,4 @@
-FROM ruby:4.0@sha256:4de17567bc750e8a509fd2181e5c5eda3137bbb635b046943277c90271e4ec1c
+FROM ruby:4.0@sha256:cac7ef0b451e3e19621bc7991f8dd0dd045f4ee57fe208ffbd2e23a9cfc38d49
 
 COPY Gemfile Gemfile
 
